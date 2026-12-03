@@ -1,0 +1,9 @@
+Company Name,Job Title,Location/Remote,Salary,Application Date,Response,Link,Link to Resume,Cover Letter,Overall Fit,Consulting,Busdev/Sales,Light Sales,PM / Delivery,Transformation,Tech,Prep Card,Callback,Interview,2nd Interview,3rd Interview,Offer,Offer Amount,Key Contact,Variable
+Bluefin Analytics,Senior Consultant,"Remote, Canada",$100K to $120K CAD,2026-08-20,Aged Out,https://example.com/jobs/1,resume-link,letter-link,3,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,prep-link,,,,,,,,
+Cedar Grid Utilities,Program Manager,Hybrid Anytown,$110K to $130K CAD (asked $125K),2026-10-02,Rejected,https://example.com/jobs/2,resume-link,letter-link,4,FALSE,FALSE,FALSE,TRUE,TRUE,TRUE,prep-link,,,,,,,,N
+Harbor Cloud,Solutions Consultant,Remote Canada,$90K to $110K CAD,2026-10-15,,https://example.com/jobs/3,resume-link,letter-link,4,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,prep-link,2026-10-28,2026-11-04,,,,,Jordan Sample,
+Lumen Path Software,Account Executive,Hybrid Anytown,$80K to $100K CAD,2026-10-22,Rejected,https://example.com/jobs/4,resume-link,letter-link,2,FALSE,TRUE,TRUE,FALSE,FALSE,TRUE,prep-link,,,,,,,,
+Maple Ridge Telecom,Delivery Lead,Onsite Anytown,$105K to $125K CAD,2026-11-01,,https://example.com/jobs/5,resume-link,letter-link,5,FALSE,FALSE,TRUE,TRUE,TRUE,TRUE,prep-link,2026-11-10,2026-11-18,2026-11-26,,,,Casey Demo,
+Northbeam Networks,"Customer Success Manager, Enterprise",Hybrid Anytown,$95K to $115K CAD,2026-11-20,,https://example.com/jobs/12345,resume-link,letter-link,4,FALSE,TRUE,TRUE,FALSE,FALSE,TRUE,prep-link,,,,,,,,
+Quartz Data Co,Engagement Manager,Remote Canada,$120K to $140K CAD (asked $130K to $140K),2026-11-24,,https://example.com/jobs/7,resume-link,letter-link,3,TRUE,TRUE,FALSE,TRUE,FALSE,TRUE,prep-link,,,,,,,,Y
+Silverline Systems,Presales Manager,Hybrid Anytown,Not listed,2026-12-01,,https://example.com/jobs/8,resume-link,letter-link,3,FALSE,TRUE,TRUE,FALSE,FALSE,TRUE,prep-link,,,,,,,,

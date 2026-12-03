@@ -36,6 +36,10 @@ The full rules are in [`workflow/instructions.md`](workflow/instructions.md).
 
 ## What the dashboard shows
 
+![Sample job search dashboard](images/dashboard-sample.svg)
+
+*Mock-up built from the fictional sample data. No real applications are shown.*
+
 The tracker sheet feeds a dashboard tab with:
 
 - Total applications and **applications per day** (overall, and by month for the last 12 months)
@@ -52,6 +56,7 @@ Formulas and notes are in [`dashboard/dashboard-notes.md`](dashboard/dashboard-n
 README.md                         this page
 workflow/instructions.md          the full workflow rules given to the AI
 dashboard/dashboard-notes.md      tracker columns and dashboard formulas
+images/dashboard-sample.svg       picture of the sample dashboard
 samples/alex-example/
   job-description.md              a made-up job posting
   resume.md                       tailored one-page resume

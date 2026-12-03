@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="700" viewBox="0 0 1100 700" font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="1100" height="700" fill="#f4f6f8"/>
+<text x="28" y="48" font-size="24" font-weight="bold" fill="#1f2933">Job Search Dashboard</text>
+<text x="28" y="72" font-size="13" fill="#66788a">Sample data for a fictional candidate (Alex Example). All companies and numbers are made up.</text>
+<rect x="28.0" y="92" width="164.0" height="84" rx="8" fill="#ffffff" stroke="#e1e6eb"/>
+<text x="42.0" y="118" font-size="12" fill="#66788a">Applications</text><text x="42.0" y="156" font-size="26" font-weight="bold" fill="#1f2933">8</text>
+<rect x="204.0" y="92" width="164.0" height="84" rx="8" fill="#ffffff" stroke="#e1e6eb"/>
+<text x="218.0" y="118" font-size="12" fill="#66788a">Applications per day</text><text x="218.0" y="156" font-size="26" font-weight="bold" fill="#1f2933">0.08</text>
+<rect x="380.0" y="92" width="164.0" height="84" rx="8" fill="#ffffff" stroke="#e1e6eb"/>
+<text x="394.0" y="118" font-size="12" fill="#66788a">Callback rate</text><text x="394.0" y="156" font-size="26" font-weight="bold" fill="#1f2933">25%</text>
+<rect x="556.0" y="92" width="164.0" height="84" rx="8" fill="#ffffff" stroke="#e1e6eb"/>
+<text x="570.0" y="118" font-size="12" fill="#66788a">Interview rate</text><text x="570.0" y="156" font-size="26" font-weight="bold" fill="#1f2933">25%</text>
+<rect x="732.0" y="92" width="164.0" height="84" rx="8" fill="#ffffff" stroke="#e1e6eb"/>
+<text x="746.0" y="118" font-size="12" fill="#66788a">Rejection rate</text><text x="746.0" y="156" font-size="26" font-weight="bold" fill="#1f2933">38%</text>
+<rect x="908.0" y="92" width="164.0" height="84" rx="8" fill="#ffffff" stroke="#e1e6eb"/>
+<text x="922.0" y="118" font-size="12" fill="#66788a">Average salary</text><text x="922.0" y="156" font-size="26" font-weight="bold" fill="#1f2933">$111K</text>
+<rect x="28" y="190" width="620" height="270" rx="8" fill="#ffffff" stroke="#e1e6eb"/>
+<text x="44" y="218" font-size="14" font-weight="bold" fill="#1f2933">Average applications per day, by month</text>
+<rect x="44.0" y="381.5" width="106.4" height="42.5" rx="3" fill="#2f6fde"/>
+<text x="97.2" y="375.5" font-size="11" fill="#66788a" text-anchor="middle">0.08</text>
+<text x="97.2" y="442" font-size="12" fill="#66788a" text-anchor="middle">Aug</text>
+<rect x="164.4" y="424.0" width="106.4" height="1.0" rx="3" fill="#2f6fde"/>
+<text x="217.6" y="418.0" font-size="11" fill="#66788a" text-anchor="middle">0.00</text>
+<text x="217.6" y="442" font-size="12" fill="#66788a" text-anchor="middle">Sep</text>
+<rect x="284.8" y="374.6" width="106.4" height="49.4" rx="3" fill="#2f6fde"/>
+<text x="338.0" y="368.6" font-size="11" fill="#66788a" text-anchor="middle">0.10</text>
+<text x="338.0" y="442" font-size="12" fill="#66788a" text-anchor="middle">Oct</text>
+<rect x="405.2" y="373.0" width="106.4" height="51.0" rx="3" fill="#2f6fde"/>
+<text x="458.4" y="367.0" font-size="11" fill="#66788a" text-anchor="middle">0.10</text>
+<text x="458.4" y="442" font-size="12" fill="#66788a" text-anchor="middle">Nov</text>
+<rect x="525.6" y="254.0" width="106.4" height="170.0" rx="3" fill="#2f6fde"/>
+<text x="578.8" y="248.0" font-size="11" fill="#66788a" text-anchor="middle">0.33</text>
+<text x="578.8" y="442" font-size="12" fill="#66788a" text-anchor="middle">Dec</text>
+<rect x="660" y="190" width="412" height="270" rx="8" fill="#ffffff" stroke="#e1e6eb"/>
+<text x="676" y="218" font-size="14" font-weight="bold" fill="#1f2933">Roles by category</text>
+<text x="676" y="258" font-size="13" fill="#1f2933">Consulting</text><rect x="796" y="246" width="88.5" height="14" rx="3" fill="#14a38b"/><text x="890.5" y="258" font-size="13" fill="#1f2933">3</text>
+<text x="676" y="288" font-size="13" fill="#1f2933">Busdev/Sales</text><rect x="796" y="276" width="147.5" height="14" rx="3" fill="#14a38b"/><text x="949.5" y="288" font-size="13" fill="#1f2933">5</text>
+<text x="676" y="318" font-size="13" fill="#1f2933">Light Sales</text><rect x="796" y="306" width="147.5" height="14" rx="3" fill="#14a38b"/><text x="949.5" y="318" font-size="13" fill="#1f2933">5</text>
+<text x="676" y="348" font-size="13" fill="#1f2933">PM / Delivery</text><rect x="796" y="336" width="118.0" height="14" rx="3" fill="#14a38b"/><text x="920.0" y="348" font-size="13" fill="#1f2933">4</text>
+<text x="676" y="378" font-size="13" fill="#1f2933">Transformation</text><rect x="796" y="366" width="88.5" height="14" rx="3" fill="#14a38b"/><text x="890.5" y="378" font-size="13" fill="#1f2933">3</text>
+<text x="676" y="408" font-size="13" fill="#1f2933">Tech</text><rect x="796" y="396" width="236.0" height="14" rx="3" fill="#14a38b"/><text x="1038.0" y="408" font-size="13" fill="#1f2933">8</text>
+<text x="676" y="440" font-size="12" fill="#8a99a8">Average fit score: 3.5 / 5</text>
+<rect x="28" y="474" width="1044" height="206" rx="8" fill="#ffffff" stroke="#e1e6eb"/>
+<text x="44" y="502" font-size="14" font-weight="bold" fill="#1f2933">Latest applications</text>
+<text x="44" y="530" font-size="12" fill="#66788a">Company</text>
+<text x="288" y="530" font-size="12" fill="#66788a">Job title</text>
+<text x="648" y="530" font-size="12" fill="#66788a">Applied</text>
+<text x="788" y="530" font-size="12" fill="#66788a">Fit</text>
+<text x="868" y="530" font-size="12" fill="#66788a">Status</text>
+<line x1="44" x2="1056" y1="540" y2="540" stroke="#e5e9ee"/>
+<text x="44" y="556" font-size="13" fill="#1f2933">Silverline Systems</text>
+<text x="288" y="556" font-size="13" fill="#1f2933">Presales Manager</text>
+<text x="648" y="556" font-size="13" fill="#1f2933">2026-12-01</text>
+<text x="788" y="556" font-size="13" fill="#1f2933">3</text>
+<text x="868" y="556" font-size="13" fill="#1f2933">Waiting</text>
+<line x1="44" x2="1056" y1="564" y2="564" stroke="#e5e9ee"/>
+<text x="44" y="580" font-size="13" fill="#1f2933">Quartz Data Co</text>
+<text x="288" y="580" font-size="13" fill="#1f2933">Engagement Manager</text>
+<text x="648" y="580" font-size="13" fill="#1f2933">2026-11-24</text>
+<text x="788" y="580" font-size="13" fill="#1f2933">3</text>
+<text x="868" y="580" font-size="13" fill="#1f2933">Waiting</text>
+<line x1="44" x2="1056" y1="588" y2="588" stroke="#e5e9ee"/>
+<text x="44" y="604" font-size="13" fill="#1f2933">Northbeam Networks</text>
+<text x="288" y="604" font-size="13" fill="#1f2933">Customer Success Manager, Enterprise</text>
+<text x="648" y="604" font-size="13" fill="#1f2933">2026-11-20</text>
+<text x="788" y="604" font-size="13" fill="#1f2933">4</text>
+<text x="868" y="604" font-size="13" fill="#1f2933">Waiting</text>
+<line x1="44" x2="1056" y1="612" y2="612" stroke="#e5e9ee"/>
+<text x="44" y="628" font-size="13" fill="#1f2933">Maple Ridge Telecom</text>
+<text x="288" y="628" font-size="13" fill="#1f2933">Delivery Lead</text>
+<text x="648" y="628" font-size="13" fill="#1f2933">2026-11-01</text>
+<text x="788" y="628" font-size="13" fill="#1f2933">5</text>
+<text x="868" y="628" font-size="13" fill="#1f2933">Interviewing</text>
+<line x1="44" x2="1056" y1="636" y2="636" stroke="#e5e9ee"/>
+<text x="44" y="652" font-size="13" fill="#1f2933">Lumen Path Software</text>
+<text x="288" y="652" font-size="13" fill="#1f2933">Account Executive</text>
+<text x="648" y="652" font-size="13" fill="#1f2933">2026-10-22</text>
+<text x="788" y="652" font-size="13" fill="#1f2933">2</text>
+<text x="868" y="652" font-size="13" fill="#1f2933">Rejected</text>
+</svg>
